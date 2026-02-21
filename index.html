@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rohanna Web Page</title>
+
+<!-- CSS CODE-->
+
+<!--Colors for storage go here, use for later-->
+
+<style>
+
+ :root {
+ --bg-color: #e9f7ef;        /* light green background */
+      --card-color: #ffffff;      /* white cards for sections */
+      --text-color: #000000;      /* black text */
+      --accent-color: #2e8b57;    /* green for links */
+      --box-color: #d9f5e6;       /* soft green for hobby boxes */
+    }
+
+
+/* Use Css to center html, color, etc.. */
+
+body {
+background-color: var(--bg-color);
+      font-family: Arial;
+      color: var(--text-color);
+      margin: 0;
+      text-align: center; /* centers the text */
+}
+
+/* Makes the scrolling smooth */
+html {
+scroll-behavior: smooth;
+}
+
+/* Header CSS */
+
+header {
+background-color: var(--card-color);
+      padding: 20px;
+}
+
+/* Nav Links CSS */
+nav a {
+ color: var(--accent-color);
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+}
+
+/* Pseudo Class (:hover) */
+nav a:hover {
+color:black;
+text-decoration: underline;
+}
+
+/* Makes card look nice and sectioned */
+section {
+background-color: var(--card-color);
+width: 80%;
+margin: 20px auto; /* makes the card centered */
+padding: 20px; /* rounds the corners of the card */
+border-radius: 12px;
+}
+
+/* Profile pic rounded and centered (margin auto centered already)*/
+img.profile {
+width: 200px;
+height: 200px;
+border-radius: 50%;
+display: block;
+margin: 15px auto;
+}
+
+/* Keeps bullets neat/centered */
+ul {
+list-style-position: inside;
+padding: 0;
+}
+
+/* Hobby boxes go across the page in rows */
+.hobby-row {
+display: flex;
+justify-content: center;
+gap: 15px;
+flex-wrap: wrap;   /* Allows them to go onto the next line if needed */
+margin-top: 10px;
+}
+
+.hobby-box {
+ background-color: var(--box-color); /* gives the box a light background */
+  padding: 15px; /* space inside the box */
+  width: 200px; /* fixed width so all boxes are the same */
+  border-radius: 10px; /* makes the corners slightly rounded */
+  border: 1px solid rgba(0,0,0,0.08); /* thin light border for visibility */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);   /* Shadow adds a small depth effect so the boxes stand out */
+
+}
+
+
+/* Footer CSS */
+footer {
+background-color: var(--card-color);
+padding: 15px;
+margin-top: 20px;
+}
+
+/* Footer Links */
+footer a {
+color: var(--accent-color);
+text-decoration: none;
+font-weight: bold;
+margin: 0 8px;
+}
+
+footer a:hover {
+color: black;
+text-decoration: underline;
+}
+
+</style>
+</head>
+
+
+
+	<body> 
+
+		<!-- Header -->
+	<header>
+		<h1> 👤 Rohanna Anderson </h1>
+
+		<!-- Nav Tags -->
+	<nav>
+	  <a href = "#about">About Me </a>
+	  <a href = "#hobbies">Hobbies</a>
+	  <a href = "#contact">Contact</a>
+	</nav>
+	</header>
+
+
+	<section id = "about">
+	  <h2>About Me</h2>
+	  <img src="Lab1Imgs/profilepic.jpeg" alt="Picture not Found" class = "profile">
+
+	  <p> 
+	My Name is <b>Rohanna Anderson</b>. This is a personal website to know more about me 😊.
+	  </p>
+
+				<!-- Div Used here -->
+	  <div> 
+	  <p>
+		I am currently learning HTML5 and CSS3 and practicing building my first personal webpage.
+	  </p>
+	  </div>
+	</section>
+
+	<!-- Hobbies Section -->
+<section id="hobbies">
+  <h2>Hobbies</h2>
+  <p> Hobbies I enjoy include: </p>
+
+<!-- List Area with <ul> only and emojis -->
+    <ul type = "circle">
+      <li>Music🎶</li>
+      <li>Exercising🏋🏻‍♀️</li>
+      <li>Cooking 👩🏻‍🍳</li>
+      <li>Gaming🎮</li>
+      <li>Photograghy📷</li>
+      <li>Reading📚</li>
+      <li>Walking🧗</li>
+    </ul>
+
+<!-- Hobby Boxes/Area Using <div> -->
+	<div class="hobby-row">
+	  <div class="hobby-box">
+	    <h3>Music</h3>
+	       <p>I enjoy playing or discovering classical music</p>
+	</div>
+
+	<div class="hobby-box">
+	    <h3>Exercise</h3>
+	       <p>I enjoy staying healthy and active</p>
+	</div>
+	<div class="hobby-box">
+	    <h3>Photograghy</h3>
+	       <p>I enjoy taking pictures of scenery</p>
+	</div>
+
+	<div class="hobby-box">
+	    <h3>Gaming</h3>
+	       <p>I enjoy playing indie horror games</p>
+	</div>
+	<div class="hobby-box">
+	    <h3>Reading</h3>
+	       <p>I enjoy psychological and neuroscience books</p>
+	</div>
+
+	<div class="hobby-box">
+	    <h3>Cooking</h3>
+	       <p>I enjoy making meals and baking</p>
+	</div>
+	<div class="hobby-box">
+	    <h3>Walking</h3>
+	       <p>I enjoy walking for hours</p>
+	</div>
+</div>
+</section>
+
+<!-- My contact details using hyperlinks and email types -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <p>
+    Email:
+    <a href="mailto:rohanna.anderson18@gmail.com" target="_self">
+      rohanna.anderson18@gmail.com
+    </a>
+  </p>
+
+  <p>
+    Social:
+    <a href="https://www.instagram.com/ro.ro_hanna/?hl=en" target="_blank">Instagram</a>
+    <a href="https://pin.it/6q0B2CuiI" target="_blank">Pinterest</a>
+    </p>
+  </section>
+
+  <!--Footer with hyperlinks -->
+  <footer>
+    <p>© 2026 Rohanna Anderson</p>
+    <a href="#about">Back to top</a>
+    <a href="#hobbies">My Hobbies</a>
+
+  </footer>
+
+
+
+
+
+
+	
+
+
+</body>
+</html>
